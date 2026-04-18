@@ -1,0 +1,14 @@
+[project]
+name = "secrs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4",
+    "polars",
+    "requests",
+    "tqdm",
+    "yahoors",
+    "yfinance",
+]
